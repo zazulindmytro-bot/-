@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "pulseauravisuals",
+  "version": "${version}",
+  "name": "PulseAura Visuals",
+  "description": "Stylish visual client shell for Fabric 1.21.4 with startup loader and ClickGUI.",
+  "authors": ["Codex"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.visuals.VisualsClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
